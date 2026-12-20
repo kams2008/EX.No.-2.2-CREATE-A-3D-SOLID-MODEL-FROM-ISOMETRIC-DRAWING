@@ -11,100 +11,43 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 3. 16 GB of RAM (integrated graphics recommend 1 GB or more)
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
-## STEP-2:  Select the Sketch Plane
- Select the TOP (XY) Plane
+## PROCEDURE:
 
-## STEP-3: Create a Sketch 
-1.  Select Sketch > Rectangle > Center Rectangle.
-2.  Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.  Click once to begin placing the rectangle.
-4.  Type the Tab button and enter the values 56 mm and 18mm for the width and height respectively.
-5.  Select Sketch > Arc > Center point arc.
-6.  Click again to place the value (Both end of the sketch). You should see the cursor snap to this location
-7.  Type the Tab button and enter the values R 18mm
-8.  Select Sketch > circle > Center point circle.
-9.  Click again to place the value (Both side of the sketch). You should see the cursor snap to this location
-10. Type the Tab button and enter the values dia 16mm
-11. Click again to place the sketch.
-12. Click Finish Sketch after completing.
+1. Sketch the base plate. Create a sketch on the XY (ground) plane. Draw a horizontal slot (Slot, then Center to Center) about 120 mm long and 40 mm wide, with rounded ends.
+2. Add the base holes. Place a circle at the center of each rounded end and dimension each at about Ø20.
 
-## STEP-4: Extrude Sketch in XY Plane
-1.	Select Extrude.
-2.	Select the sketch.
-3.	Click again to place the value.
-4.	Type in the value of 8mm. 
-5.	Press ENTER to accept the value.
+<img width="293" height="440" alt="Screenshot 2026-12-06 222030" src="https://github.com/user-attachments/assets/4b2fd644-1c8d-4dd5-ac90-0428391dac18" />
 
-## STEP-5:  Start the sketch command
-   Select Sketch > Create Sketch.
+3. Extrude the base. Finish the sketch and press E. Select the slot profile with the two holes and extrude about 10 mm.
+4. Sketch the vertical block. Create a new sketch on the top face of the base plate. Draw a rectangle near the middle of the slot, around 30 mm by 30 mm, positioned toward the back edge.
+5. Extrude the block upward. Extrude it about 60 mm so it stands as a tall column. Use the Join operation so it merges with the base.
+6. Sketch the support rib profile. Create a sketch on the side plane through the block's center, or on the block's side face. Draw a right triangle (or a slanted quadrilateral) running from the base plate up the block's side.
+7. Extrude the rib. Extrude it about 8 to 10 mm thick, centered on the block side, using Join.
+8. Plan the angled arm. Create a sketch on the top face of the block. Draw the outline of the arm, a rectangle that stretches from the block toward the boss, with a rounded end that matches the boss diameter.
+9. Extrude the arm. Extrude it about 15 mm upward with Join, so the arm sits flush with the top of the block.
+10. Draw the boss circle. Create a sketch on the top face of the arm's rounded end. Draw a circle about Ø40, concentric with the arm's rounded end.
 
-## STEP-6: Select the Sketch Plane
-	Select the TOP SURFACE of the 3D block 
-  
-## STEP-7: Create a RECTANGLE 
-1.	Select Sketch > RECTANGLE  > CENTER RECTANGLE.
-2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the RECTANGLE.
-4.	Type the Tab button and enter the values 40mm and 10mm for the width and height respectively
-5.	Click again to place the RECTANGLE.
-6.	Click Finish Sketch after completing.
+<img width="248" height="382" alt="Screenshot 2026-12-06 222108" src="https://github.com/user-attachments/assets/b688065d-84f5-4cb7-8543-4a2771e24274" />
 
-## STEP-8:  Extrude RECTANGLE 
-1.	Select Extrude.
-2.	Select the Rectangle sketch.
-3.	Click again to place the value.
-4.	Type in the value of 32mm. 
-5.	Press ENTER to accept the value.
+11. Extrude the boss. Extrude it about 20 mm upward with Join to create the raised cylinder.
+12. Cut the boss hole. Create a sketch on the top face of the boss. Draw a concentric Ø25 circle and use Extrude with the Cut operation to drill through the whole boss and arm.
+13. Fillet the base. Use Fillet (F) on the edges where needed. In the reference the edges look sharp, so only add fillets if you want a softer look.
 
-## STEP-9: Create a TRIANGLE 
-1.	Select Sketch > TRIANGLE > CENTER TRIANGLE .
-2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the TRIANGLE.
-4.	Type the Tab button and enter the values 32mm and 12mm for the width and height respectively
-5.	Click again to place the TRIANGLE.
-6.	Click Finish Sketch after completing.
+<img width="293" height="440" alt="Screenshot 2026-12-06 222030" src="https://github.com/user-attachments/assets/a39b3ab3-3a78-4504-bdfa-6d9a79b2e444" />
 
-## STEP-10:  Extrude TRIANGLE
-1.	Select Extrude.
-2.	Select the TRIANGLE sketch.
-3.	Click again to place the value.
-4.	Type in the value of 6mm in both direction option. 
-5.	Press ENTER to accept the value.
+14. Check the geometry. Rotate the model and compare it with the reference. Make sure the rib, block, arm, and boss line up, and adjust dimensions through the Timeline if anything is off.
+15. Apply a material and finish. Right-click the body and choose Physical Material, then pick a metal or plastic. Save the file (Ctrl + S), and optionally set an Appearance to match the dark gray
+look.
 
-## STEP-11: Create a PENTAGON 
-1.	Select Sketch > polygon > circumscribed polygon.
-2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the polygon.
-4.	Type the Tab button and enter the values 40mm and 30mm, for the width and height respectively and Choose 3 Side
-5.	Click again to place the polygon.
-6.	Click Finish Sketch after completing.
+<img width="237" height="137" alt="Screenshot 2026-12-06 222121" src="https://github.com/user-attachments/assets/c16fcdb9-469c-4ddb-9452-be552b538b19" />
 
-## STEP-12: Extrude PENTAGON
-1.	Select Extrude.
-2.	Select the PENTAGON sketch.
-3.	Click again to place the value.
-4.	Type in the value of 10mm. 
-5.	Press ENTER to accept the value.
+## SKETCHES:
 
-## STEP-13: Create a CIRCLE 
-1.	Select Sketch > CIRCLE > CENTER CIRCLE.
-2.	Now hover over the origin (Pentagan end side) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the CIRCLE.
-4.	Type the Tab button and enter the value DIA 30mm and 20mm, inner and outer diameter respectively .
-5.	Click again to place the circle.
-6.	Click Finish Sketch after completing.
+<img width="857" height="705" alt="Screenshot 2026-12-06 231744" src="https://github.com/user-attachments/assets/bf87b5a0-09e9-4fac-be85-dd8c0133fd31" />
 
-## STEP-14:  Extrude CIRCLE 
-1.	Select Extrude.
-2.	Select the pentogan sketch.
-3.	Click again to place the value.
-4.	Type in the value of 10mm on both side. 
-5.	Press ENTER to accept the value.
+## OUTPUT:
 
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198523331-05ace360-502b-4569-b9b4-31c60e3cd554.png)
-
-Output:
+<img width="752" height="537" alt="image" src="https://github.com/user-attachments/assets/6351ddc7-77ce-49d3-ab78-5a2da2a5056b" />
 
 ## RESULT: 
 Thus, the 3D model is created from given isometric drawing.
